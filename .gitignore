@@ -1,0 +1,25 @@
+# katalog wirtualnego środowiska
+venv/
+ENV/
+env/
+
+# pliki Pythona
+__pycache__/
+*.py[cod]
+*.pyo
+
+# pliki edytorów
+.vscode/
+.idea/
+
+# systemowe
+.DS_Store
+Thumbs.db
+
+# pliki tymczasowe
+*.log
+*.tmp
+
+# nie wrzucaj kluczy/API itp.
+*.env
+.env

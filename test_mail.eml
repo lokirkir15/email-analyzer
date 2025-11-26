@@ -1,0 +1,1187 @@
+Delivered-To: kkrzysiu.wisniewski@gmail.com
+Received: by 2002:a05:6638:13c4:b0:5b8:dc6c:7c35 with SMTP id i4csp2039862jaj;
+        Mon, 24 Nov 2025 11:40:50 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGAFDyO4rAoAQzeAQdW9+X5OpziueFCadLJ/AxXm1fH9Kylfp2eEPZsdFqX/xobQy+LftV7
+X-Received: by 2002:a05:600c:4746:b0:477:1bb6:17de with SMTP id 5b1f17b1804b1-477c01e2521mr147510245e9.30.1764013250304;
+        Mon, 24 Nov 2025 11:40:50 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1764013250; cv=none;
+        d=google.com; s=arc-20240605;
+        b=CpqN5OmMrPsLN+vsAroxMW/25M6e72Ielb0PnUZpXU2B7GE4AFoINwg/zI48kbz7pc
+         N+E3M5G34XywzokVg/MRbxQ6eFWx+QOgBxp86LAHGiW4zZAl9/w6Jkzr+iJqgj49VeIc
+         dCvUasXMuFge6aCR2kbsPWSlZgH3KXjGR3AzKRJq6zaHr7I99mIZpTa8g0Sh2VCXJ6cj
+         MjJxEK4sUGvMGcu0U32+L7iwAKATqRBc1D+bgcdkyUnOCymL40kLwtdU3wu8CgYt5fQU
+         0eHb+8lmQy810lm1E5IVeB/+KDD578Z1dIsdB79FQ+4SLDlZ14YeZvweeFIL3mYqvh/u
+         YwcQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=message-id:list-unsubscribe-post:list-unsubscribe:to:from:subject
+         :mime-version:date:sender:dkim-signature:dkim-signature;
+        bh=E9ePyHADeMNsN4VaMH1KAlVdgBv2aMyFuSppYOWMCDM=;
+        fh=nAU6fLttwsCHYd95cWQyNfzwc5PBOWjrp67p1JWm03g=;
+        b=bYLG0zCz3SdJ8cG7aYDZW+qjH1c/UUbKn6J5kI1DTQuxUzLdmyOdXTSROLLwxbAMez
+         qg7YgrLCRqVa1NtcWq726TytfzZtpULCrI91S+FQ+ggqQ3Ge8+sEOZobDOP4lvu+N6nq
+         hWJnUEhSVR5gVOWKLSMbDlLo9EqiDHkO7s30ziyhUEPq3sanYiQ+O+u64QL/gKJrBtZE
+         36o4hzbkydLPzptBjv2OybquY12Ltw5fWp9lbG/tfVR0D4YN23b+zIXrFigkwZpe6iWW
+         r+txQQj7k4Xsg/ErKpHw6P8nG5Tg15e/z3TgYg6fOa8ws1rsAYNZWbGnidhY5pvHDZfi
+         uFLA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@eu.temuemail.com header.s=email header.b="i+TYI/hD";
+       dkim=pass header.i=@eu.mailgun.org header.s=krs2 header.b=o8WrS575;
+       spf=pass (google.com: domain of bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com designates 204.220.161.89 as permitted sender) smtp.mailfrom="bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=temuemail.com
+Return-Path: <bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com>
+Received: from a89.abadd7b1.euw1.send.eu.mailgun.net (a89.abadd7b1.euw1.send.eu.mailgun.net. [204.220.161.89])
+        by mx.google.com with UTF8SMTPS id 5b1f17b1804b1-477bf372c0esi47283885e9.79.2025.11.24.11.40.50
+        for <kkrzysiu.wisniewski@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Mon, 24 Nov 2025 11:40:50 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com designates 204.220.161.89 as permitted sender) client-ip=204.220.161.89;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@eu.temuemail.com header.s=email header.b="i+TYI/hD";
+       dkim=pass header.i=@eu.mailgun.org header.s=krs2 header.b=o8WrS575;
+       spf=pass (google.com: domain of bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com designates 204.220.161.89 as permitted sender) smtp.mailfrom="bounce+731430.435d5-kkrzysiu.wisniewski=gmail.com@eu.temuemail.com";
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=temuemail.com
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=eu.temuemail.com; q=dns/txt; s=email; t=1764013249; x=1764020449;
+ h=Message-Id: List-Unsubscribe-Post: List-Unsubscribe: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender: Sender: X-Feedback-Id;
+ bh=E9ePyHADeMNsN4VaMH1KAlVdgBv2aMyFuSppYOWMCDM=;
+ b=i+TYI/hDzoNvOBjJUbDMBE76c3uBKHlxvkzVFX2HCXMyzWpUadagXI9dbPZRrW/NL9P8LdC30La+o9ZevYZUMvgoRkBpmdlOjcBpX+CW/Jz2z652Z/PKd+bA4Q1zSAPJu5KC5Jk7DHAMMuMBDLgQ91x2dUNQmgCOtv7IzBghqJc=
+DKIM-Signature: a=rsa-sha256; v=1; c=relaxed/relaxed; d=eu.mailgun.org; q=dns/txt; s=krs2; t=1764013249; x=1764020449;
+ h=Message-Id: List-Unsubscribe-Post: List-Unsubscribe: To: To: From: From: Subject: Subject: Content-Type: Mime-Version: Date: Sender: Sender: X-Feedback-Id;
+ bh=E9ePyHADeMNsN4VaMH1KAlVdgBv2aMyFuSppYOWMCDM=;
+ b=o8WrS575inUHlyQi6tvKeqeOU1k8BP8s8VV+Sugv1QkJqVruVPKJ6jXqzb6txo2rz/k+r1iPIUcR32HF3Hs/ACqbg4mE9V2gvMBjcay2gGjsli0Q7UpIap/bh7aNiYuvsWFCRK0+dnLzLd2tpVJjk/1CzWupa2JHh1wVlQ+DF6o=
+X-Mailgun-Sid: WyI2NDRmNiIsImtrcnp5c2l1Lndpc25pZXdza2lAZ21haWwuY29tIiwiNDM1ZDUiXQ==
+X-Feedback-Id: temu@eu.temuemail.com::6581407eeafe5903830969a6:mailgun
+Received: by 15add2fdc540b20a6036651c2c142727260a6c1139e6d47d31ae163e1971756a with HTTP
+ id 6924b4c1ced19bbbbb2836b1; Mon, 24 Nov 2025 19:40:49 GMT
+X-Mailgun-Sending-Ip: 204.220.161.89
+Sender: temu@eu.temuemail.com
+Date: Mon, 24 Nov 2025 19:40:49 +0000
+Mime-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="bc4436bef5f005ef123d25a5e55b9ab521512ded9ea97476f46458bc8018"
+Subject: =?UTF-8?b?8J+SjCBNYXN6IHdhxbxueSBlLW1haWw=?=
+From: Temu <temu@eu.temuemail.com>
+To: kkrzysiu.wisniewski@gmail.com
+List-Unsubscribe: <mailto:unsubscribe@eu.temuemail.com?subject=162-20251125-03-B-935257858719682561-449-rmFoVu7r>,<https://api-eu.temu.com/api/bg/yone/mail/unsubscribe/one_click_record?msgid=162-20251125-03-B-935257858719682561-449-rmFoVu7r>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-Mailgun-Variables: {"my-var":
+ "{\"mail_gun_sign_id\":\"mail_gun_b23c3f9f-3adc-4165-a5bb-a4ae3e04fea8\",\"mail_gun_sign\":\"0A023659120830426443317854331A401F19C78671F98B9E5A12AF5F8B76EA804CE562336764D1B43A5AE8804A27685C90C8785066C9E9F5411D93553CA08D8E42A8A00930A5AF9725A9FEBE1EE8C18B3002\",\"msg_id\":\"162-20251125-03-B-935257858719682561-449-rmFoVu7r\"}"}
+Message-Id: <20251124194049.274dbbfdfa601c60@eu.temuemail.com>
+
+--bc4436bef5f005ef123d25a5e55b9ab521512ded9ea97476f46458bc8018
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="utf-8"
+
+-----------------------------------------------------------------------
+Temu
+-----------------------------------------------------------------------
+
+To properly view the full message content, please open this email in a high=
+ version mail client or browser.
+
+Visit this website to see our recommended products: https://app.temu.com/mb=
+s_landing_goods.html?_bg_fs=3D1&_x_cid=3Dtextmail&_p_landing=3D1&_x_src=3Dm=
+ail&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&locale_overri=
+de=3D162~pl~PLN
+
+-----------------------------------------------------------------------
+
+Unsubscribe
+https://www.temu.com/bgms_unsubscribe_email.html?_p_landing=3D1&_x_src=3Dma=
+il1&_x_cid=3Dtextmail&_x_sid=3Dunsubscribe&locale_exemption_scene=3Dunsubsc=
+ribe&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&locale_overr=
+ide=3D162~pl~PLN
+
+Terms & Conditions
+https://www.temu.com/terms-of-use.html?_p_landing=3D1&_x_src=3Dmail&_x_cid=
+=3Dtextmail
+
+Privacy & Cookie Policy
+https://www.temu.com/bgp_private_policy.html?_p_landing=3D1&_x_src=3Dmail&_=
+x_cid=3Dtextmail
+
+-----------------------------------------------------------------------Masz=
+ ofert=C4=99-niespodziank=C4=99 >> =CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=
+=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =
+=C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=
+=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=
+=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=
+=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =E2=80=8C =C2=A0 =E2=80=87 =C2=AD=CD=8F =
+=E2=80=8C =C2=A0 =E2=80=87 =C2=AD Masz ofert=C4=99-niespodziank=C4=99 >> =
+=E2=80=8A =E2=80=8A =E2=80=8A =E2=80=8A =E2=80=8A =E2=80=8A =E2=80=8A =E2=
+=80=8A Znajd=C5=BA=C2=A0=C2=A0nas=C2=A0=C2=A0na UWAGA: Jest to automatyczni=
+e wygenerowana wiadomo=C5=9B=C4=87 e-mail, prosimy nie odpowiada=C4=87. Adr=
+es biura: First Floor, 25 St Stephens Green, Dublin 2, Ireland =C2=A0Pod ty=
+m adresem nie przyjmujemy zwrot=C3=B3w produkt=C3=B3w. Je=C5=9Bli chcesz zw=
+r=C3=B3ci=C4=87 produkty, popro=C5=9B o zwrot i u=C5=BCyj etykiety Temu. Kl=
+iknij, aby wy=C5=9Bwietli=C4=87 wi=C4=99cej szczeg=C3=B3=C5=82=C3=B3w. W ra=
+zie jakichkolwiek pyta=C5=84 prosimy o kontakt z dzia=C5=82em obs=C5=82ugi =
+klienta. Polityka prywatno=C5=9Bci i plik=C3=B3w cookie=C2=A0|=C2=A0Regulam=
+in=C2=A0|=C2=A0Zrezygnuj z subskrypcji=C2=A0|=C2=A0Unsubscribe
+--bc4436bef5f005ef123d25a5e55b9ab521512ded9ea97476f46458bc8018
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="utf-8"
+
+<!doctype html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:offi=
+ce"><head><title></title><!--[if !mso]><!--><meta http-equiv=3D"X-UA-Compat=
+ible" content=3D"IE=3Dedge"><!--<![endif]--><meta http-equiv=3D"Content-Typ=
+e" content=3D"text/html; charset=3DUTF-8"><meta name=3D"viewport" content=
+=3D"width=3Ddevice-width,initial-scale=3D1"><style type=3D"text/css">#outlo=
+ok a { padding:0; }
+      body { margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size=
+-adjust:100%; }
+      table, td { border-collapse:collapse;mso-table-lspace:0pt;mso-table-r=
+space:0pt; }
+      img { border:0;height:auto;line-height:100%; outline:none;text-decora=
+tion:none;-ms-interpolation-mode:bicubic; }
+      p { display:block;margin:13px 0; }</style><!--[if mso]>
+    <noscript>
+    <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    </noscript>
+    <![endif]--><!--[if lte mso 11]>
+    <style type=3D"text/css">
+      .mj-outlook-group-fix { width:100% !important; }
+    </style>
+    <![endif]--><style type=3D"text/css">@media only screen and (min-width:=
+480px) {
+        .mj-column-per-100 { width:100% !important; max-width: 100%; }
+      }</style><style media=3D"screen and (min-width:480px)">.moz-text-html=
+ .mj-column-per-100 { width:100% !important; max-width: 100%; }</style><sty=
+le type=3D"text/css">@media only screen and (max-width:480px) {
+      table.mj-full-width-mobile { width: 100% !important; }
+      td.mj-full-width-mobile { width: auto !important; }
+    }</style><style type=3D"text/css">.hidden_module {
+                  padding: 0px !important;
+                  height: 0px !important;
+                  overflow: hidden !important;
+                }
+                .hidden_module img {
+                  visibility: hidden !important;
+                  opacity: 0 !important;
+                  display: none !important;
+                }
+               =20
+=2EhiddenImg img {
+    visibility: hidden !important;
+    opacity: 0 !important;
+    display: none !important;
+}=20
+
+
+                  .email-container {
+                    background: url(https://aimg.kwcdn.com/upload_aimg/temu=
+/landing/30d24058-a501-4cca-b840-cf345a447fbf.png.slim.png) !important;
+                    max-width: 600px !important;
+                    margin: 0 auto !important;
+                  }</style><link href=3D"https://api-euo.temu.com/callback/=
+doha/track/css/cd?tracking_point=3D2&msgid=3D162-20251125-03-B-935257858719=
+682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B=
+07E1B56A926879C9F0211061B0649933FB37F2377FEADF7DA83AA2C413D2516BD8CA1280E1B=
+2EBF9F3A3D1A77E4465839C1EA20BEB2B375A2FE3EF1B62450EFCCFE341139919348B89BA56=
+BB3ADCEC4AC257170A6E26F36B3A9FCF41781FDBBFAF8AC59176F72540C4F28A60BE27833F9=
+8CC3281FB7E059D0C92D105A84370D212D7FE06525EA6A580D22333C640679EC8F9589F8288=
+6" rel=3D"stylesheet" type=3D"text/css"><style>@media screen and (max-width=
+: 480px) {
+    .mb_nor_dt {
+        background-image: url("https://api-euo.temu.com/callback/doha/dot?t=
+y=3Dmb&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=
+=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B07E1B56A926879C9F0211061B06499=
+33FB37F2377FEAD18B2B5680D1C5BBB15012222AB417130B7C91EDAC0E3FFDD34FFAC418BA2=
+0D21F1F45BB02F7CE90CE7FF2AA2606E33FCAA17AF4E0C0D0C1360EF10524A854F53ADC6448=
+731089EAFA0F18088C4FF781481562F3B8B9885EF4511290D259CD89543F03250221FE3763E=
+85F50F52B59EAE");
+    }
+    .compliance_text{
+        font-size: 12px;
+        color: #9e9e9e;
+    }
+    .price_text{
+        font-size: 10px;
+        color: #9e9e9e;
+    }
+}
+
+@media screen and (min-width: 480px) {
+    .mb_nor_dt {
+        background-image: url("https://api-euo.temu.com/callback/doha/dot?t=
+y=3Ddt&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=
+=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B07E1B56A926879C9F0211061B06499=
+33FB37F2377FEAD0357E085584190DAB205DD832E0F5F60B7C91EDAC0E3FFDD34FFAC418BA2=
+0D21F1F45BB02F7CE90CE7FF2AA2606E33FCAA17AF4E0C0D0C1360EF10524A854F53ADC6448=
+731089EAFA0F18088C4FF781481562F3B8B9885EF4511290D259CD89543F03250221FE3763E=
+85F50F52B59EAE");
+    }
+    .compliance_text{
+        letter-spacing: 1px;
+        font-size: 16px;
+        color: #9e9e9e;
+    }
+    .price_text{
+        letter-spacing: 1px;
+        font-size: 16px;
+        color: #9e9e9e;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .dk_nor_ndk {
+        background-image: url("https://api-euo.temu.com/callback/doha/dot?t=
+y=3Ddk&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=
+=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B07E1B56A926879C9F0211061B06499=
+33FB37F2377FEAD99068E4DA69D1FC47274E4A3C8A9CB3FB7C91EDAC0E3FFDD34FFAC418BA2=
+0D21F1F45BB02F7CE90CE7FF2AA2606E33FCAA17AF4E0C0D0C1360EF10524A854F53ADC6448=
+731089EAFA0F18088C4FF781481562F3B8B9885EF4511290D259CD89543F03250221FE3763E=
+85F50F52B59EAE");
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    .dk_nor_ndk {
+        background-image: url("https://api-euo.temu.com/callback/doha/dot?t=
+y=3Dndk&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landin=
+g=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B07E1B56A926879C9F0211061B0649=
+933FB37F2377FEADD3E2DD3087852E79B318CAC243749BE36CDD1C3029790AE59BCA30C789C=
+3D3B890AD3C3E007BEA9D3410F641B2740D73538EB730404277602FE3669DDDFE2063276BB1=
+ABBE7DE821DD00C57E3D360608F0DC517474F9AC1148D1CEAD4A00E86203BE161A27CB78C4F=
+440E8A860D56644");
+    }
+}</style></head><body style=3D"word-spacing:normal;"><div class=3D"email-co=
+ntainer"><!--[if mso | IE]><table align=3D"center" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" class=3D"email-block-outlook node-idx-content.chil=
+dren.[0]-outlook node-type-section-outlook" role=3D"presentation" style=3D"=
+width:600px;" width=3D"600" ><tr><td style=3D"line-height:0px;font-size:0px=
+;mso-line-height-rule:exactly;"><![endif]--><div class=3D"email-block node-=
+idx-content.children.[0] node-type-section" style=3D"margin:0px auto;max-wi=
+dth:600px;"><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0" role=3D"presentation" style=3D"width:100%;"><tbody><tr><td style=
+=3D"direction:ltr;font-size:0px;padding:0px;text-align:center;"><!--[if mso=
+ | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspac=
+ing=3D"0"><tr><td class=3D"" style=3D"vertical-align:top;width:600px;" ><![=
+endif]--><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"fon=
+t-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-alig=
+n:top;width:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" =
+role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"border:none;ve=
+rtical-align:top;padding:0px;"><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"le=
+ft" style=3D"font-size:0px;padding:0px;word-break:break-word;"><!--[if mso =
+| IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0"><tr><td height=3D"0px" style=3D"vertical-align:top;height:0px;"><!=
+[endif]--><div style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;H=
+elvetica Neue&#x27;, Helvetica, Arial, sans-serif;font-size:0px;font-weight=
+:400;line-height:1.7;text-align:left;color:#000000;height:0px;"><div dir=3D=
+"ltr" style=3D"opacity: 0;text-align: left;display: none;visibility: none; =
+width: 0; height: 0; font-size: 0px;">Masz ofert=C4=99-niespodziank=C4=99 &=
+gt;&gt; &#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy=
+;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847;=
+ &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj;=
+ &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp;=
+ &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199=
+; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;=
+&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; =
+&zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; =
+&nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; =
+&#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199;=
+ &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&=
+#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &=
+zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &=
+nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &=
+#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; =
+&shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#=
+847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &z=
+wnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &n=
+bsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#=
+8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &=
+shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#8=
+47; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zw=
+nj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nb=
+sp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8=
+199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &s=
+hy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#84=
+7; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwn=
+j; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbs=
+p; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#81=
+99; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &sh=
+y;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847=
+; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj=
+; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp=
+; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#819=
+9; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy=
+;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847;=
+ &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj;=
+ &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp;=
+ &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199=
+; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;=
+&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; =
+&zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; =
+&nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; =
+&#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199;=
+ &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&=
+#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &=
+zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &=
+nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &=
+#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; =
+&shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#=
+847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &z=
+wnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &n=
+bsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#=
+8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &=
+shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#8=
+47; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zw=
+nj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nb=
+sp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8=
+199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &s=
+hy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#84=
+7; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwn=
+j; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbs=
+p; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#81=
+99; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &sh=
+y;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847=
+; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj=
+; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp=
+; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#819=
+9; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy=
+;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847;=
+ &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj;=
+ &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp;=
+ &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199=
+; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;=
+&#847; &zwnj; &nbsp; &#8199; &shy;&#847; &zwnj; &nbsp; &#8199; &shy;</div><=
+/div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr><tr><td alig=
+n=3D"left" style=3D"font-size:0px;padding:0px;word-break:break-word;"><div =
+style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#=
+x27;, Helvetica, Arial, sans-serif;font-size:14px;font-weight:400;line-heig=
+ht:1.7;text-align:left;color:#000000;"><table dir=3D"ltr" cellPadding=3D"0"=
+ cellSpacing=3D"0" width=3D"100%" border=3D"0"><tbody><tr style=3D"color:#4=
+23f40;font-size:10px;vertical-align:top;line-height:16px"><td align=3D"left=
+" width=3D"100%" style=3D"padding:5px 0px"><span dir=3D"ltr">Masz ofert=C4=
+=99-niespodziank=C4=99 &gt;&gt;</span></td></tr></tbody></table></div></td>=
+</tr><tr><td align=3D"center" style=3D"font-size:0px;padding:10px 0px 10px =
+0px;word-break:break-word;"><table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" role=3D"presentation" style=3D"border-collapse:collapse;border-spa=
+cing:0px;"><tbody><tr><td style=3D"width:50px;"><a href=3D"https://app.temu=
+=2Ecom/index.html?site_id=3D112&locale=
+_override=3D162~pl~PLN&mm_rid=3D1-CgI2W=
+RIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_p_landing=3D1&_x_src=3Dmail&_x=
+_sid=3Dheader" target=3D"_blank"><img height=3D"auto" src=3D"https://aimg.k=
+wcdn.com/upload_aimg/email/45e11d4c-3b8e-4f67-9a53-788b80c9a90c.png.slim.pn=
+g" style=3D"border:0;display:block;outline:none;text-decoration:none;height=
+:auto;width:100%;font-size:13px;" width=3D"50"></a></td></tr></tbody></tabl=
+e></td></tr><tr><td align=3D"left" class=3D"hiddenImg" style=3D"font-size:0=
+px;padding:0px;word-break:break-word;"><!--[if mso | IE]><table role=3D"pre=
+sentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td height=
+=3D"1px" style=3D"vertical-align:top;height:1px;"><![endif]--><div style=3D=
+"font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, He=
+lvetica, Arial, sans-serif;font-size:14px;font-weight:400;line-height:1.7;t=
+ext-align:left;color:#000000;height:1px;"><img height=3D"1" src=3D"https://=
+api-euo.temu.com/callback/doha/open/track?tracking_point=3D1&msgid=3D162-20=
+251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&si=
+gn=3D81A4A23076E200F174B07E1B56A926879C9F0211061B0649933FB37F2377FEAD2B8B02=
+0CE1A2470DEF09886F9017A7EF140305F9765E770947E58D0B3D57A4F49B772958308CD72D6=
+6FCE5090919859E41DCD48C92B5BC9C18DC7AB7D81DFA2346D392026D50B6D22B968AC871E2=
+CC8A72F55F0AA807E723B37BBD802F57C55BD932B8791B66802B8C4CB8223F3F56AF7A55EDE=
+E4503BF31EB2DD09FCF46927B" style=3D"border:0;visibility:hidden;opacity:0;di=
+splay:none;outline:none;text-decoration:none;height:1px;width:100%;font-siz=
+e:13px;" width=3D"1"></div><!--[if mso | IE]></td></tr></table><![endif]-->=
+</td></tr><tr><td align=3D"left" style=3D"font-size:0px;padding:0;word-brea=
+k:break-word;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0"><tr><td height=3D"0" style=3D"vertical-=
+align:top;height:0;"><![endif]--><div style=3D"font-family:Graphik-medium, =
+Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-serif;fo=
+nt-size:0;font-weight:400;line-height:1.7;text-align:left;color:#000000;hei=
+ght:0;"><div class=3D"mb_nor_dt" style=3D"width:0px;height:0px;visibility:h=
+idden;opacity:0"></div><div class=3D"dk_nor_ndk" style=3D"width:0px;height:=
+0px;visibility:hidden;opacity:0"></div><picture style=3D"width:0px;height:0=
+px;visibility:hidden;opacity:0"><source srcSet=3D"https://api-euo.temu.com/=
+callback/doha/dot?ty=3Dmsol&msgid=3D162-20251125-03-B-935257858719682561-44=
+9-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&sign=3D81A4A23076E200F174B07E1B56A9=
+26879C9F0211061B0649933FB37F2377FEAD9086514A28F7D9A9E478739113253C445AAB98C=
+25FCE86C92AEB23D21561105B41DCD48C92B5BC9C18DC7AB7D81DFA2346D392026D50B6D22B=
+968AC871E2CC8A72F55F0AA807E723B37BBD802F57C55BD932B8791B66802B8C4CB8223F3F5=
+6AF7A55EDEE4503BF31EB2DD09FCF46927B" media=3D"(min-width: 0)"><img style=3D=
+"width:0px;height:0px;visibility:hidden;opacity:0" src=3D"https://aimg.kwcd=
+n.com/upload_aimg/message/abf860ab-1365-46ea-9c54-feb88b7fc6b3.gif.slim.gif=
+"></picture></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr=
+></tbody></table></td></tr></tbody></table></div><!--[if mso | IE]></td></t=
+r></table><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></t=
+d></tr></table><![endif]--><div style=3D"width:0px;height:0px;visibility:hi=
+dden;opacity:0" class=3D"pvi"></div><!--[if mso | IE]><table align=3D"cente=
+r" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"pres=
+entation" style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-heigh=
+t:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div style=
+=3D"margin:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:10=
+0%;"><tbody><tr><td style=3D"border:none;direction:ltr;font-size:0px;paddin=
+g:0px 0px 0px 0px;text-align:center;"><!--[if mso | IE]><table role=3D"pres=
+entation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D=
+"" style=3D"vertical-align:top;width:600px;" ><![endif]--><div class=3D"mj-=
+column-per-100 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left=
+;direction:ltr;display:inline-block;vertical-align:top;width:100%;"><table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" widt=
+h=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0px 0px 0px 0=
+px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-size:0px=
+;padding:0px 0px 0px 0px;word-break:break-word;"><table cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" border=3D"0" style=3D"color:#000000;font-fa=
+mily:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica,=
+ Arial, sans-serif;font-size:13px;line-height:22px;table-layout:auto;width:=
+100%;border:none;"><tr><td style=3D"width:27.44%;font-size:0;line-height:1"=
+><a href=3D"https://app.temu.com/category.html?opt_id=3D95&amp;site_id=3D11=
+2&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyq=
+e6EmA7Rz28oAjAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dcolumn_bar_1" sty=
+le=3D"display:block"><img src=3D"https://aimg.kwcdn.com/shark-push/1eac598c=
+b8/b9b5312f7a0ffe52ab7c234bd4750d81.png?imageMogr2/cut/247x84x0x0" width=3D=
+"100%"></a></td><td style=3D"width:24.77%;font-size:0;line-height:1"><a hre=
+f=3D"https://app.temu.com/category.html?opt_id=3D36&amp;site_id=3D112&local=
+e_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7R=
+z28oAjAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dcolumn_bar_2" style=3D"d=
+isplay:block"><img src=3D"https://aimg.kwcdn.com/shark-push/1eac598cb8/b9b5=
+312f7a0ffe52ab7c234bd4750d81.png?imageMogr2/cut/223x84x247x0" width=3D"100%=
+"></a></td><td style=3D"width:21.44%;font-size:0;line-height:1"><a href=3D"=
+https://app.temu.com/category.html?opt_id=3D248&amp;site_id=3D112&locale_ov=
+erride=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28o=
+AjAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dcolumn_bar_3" style=3D"displ=
+ay:block"><img src=3D"https://aimg.kwcdn.com/shark-push/1eac598cb8/b9b5312f=
+7a0ffe52ab7c234bd4750d81.png?imageMogr2/cut/193x84x470x0" width=3D"100%"></=
+a></td><td style=3D"width:26.33%;font-size:0;line-height:1"><a href=3D"http=
+s://app.temu.com/category.html?opt_id=3D25&amp;site_id=3D112&locale_overrid=
+e=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&=
+_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dcolumn_bar_4" style=3D"display:bl=
+ock"><img src=3D"https://aimg.kwcdn.com/shark-push/1eac598cb8/b9b5312f7a0ff=
+e52ab7c234bd4750d81.png?imageMogr2/cut/237x84x663x0" width=3D"100%"></a></t=
+d></tr></table></td></tr></tbody></table></td></tr></tbody></table></div><!=
+--[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody></table></d=
+iv><!--[if mso | IE]></td></tr></table><table align=3D"center" border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentation" style=
+=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height:0px;font-size=
+:0px;mso-line-height-rule:exactly;"><![endif]--><div style=3D"margin:0px au=
+to;max-width:600px;"><table align=3D"center" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;"><tbody><tr><=
+td style=3D"direction:ltr;font-size:0px;padding:0px;text-align:left;"><!--[=
+if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0"><tr><td class=3D"" style=3D"vertical-align:top;width:600px;=
+" ><![endif]--><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" style=3D"vertical-align:top;" width=3D"100%"><=
+tbody><tr><td style=3D"font-size:0px;padding:   ;word-break:break-word;"><d=
+iv style=3D"height:5px;line-height:5px;">&#8202;</div></td></tr></tbody></t=
+able></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></tbod=
+y></table></div><!--[if mso | IE]></td></tr></table><table align=3D"center"=
+ border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presen=
+tation" style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height:=
+0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div style=3D"=
+margin:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;"=
+><tbody><tr><td style=3D"border:none;direction:ltr;font-size:0px;padding:0p=
+x 0px 0px 0px;text-align:center;"><!--[if mso | IE]><table role=3D"presenta=
+tion" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"ema=
+il-block-outlook node-idx-content.children.[3].children.[0]-outlook node-ty=
+pe-wrapper-outlook" width=3D"600px" ><table align=3D"center" border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" class=3D"email-block-outlook node-idx-co=
+ntent.children.[3].children.[0]-outlook node-type-wrapper-outlook" role=3D"=
+presentation" style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-h=
+eight:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div cla=
+ss=3D"email-block node-idx-content.children.[3].children.[0] node-type-wrap=
+per" style=3D"margin:0px auto;max-width:600px;"><table align=3D"center" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"width:100%;"><tbody><tr><td style=3D"border:none;direction:ltr;font-siz=
+e:0px;padding:0px 0px 0px 0px;text-align:center;"><!--[if mso | IE]><table =
+role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr>=
+<td class=3D"" style=3D"vertical-align:top;width:600px;" ><![endif]--><div =
+class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-size:0px;tex=
+t-align:left;direction:ltr;display:inline-block;vertical-align:top;width:10=
+0%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0=
+px 0px 0px 0px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"center" style=3D=
+"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+border-collapse:collapse;border-spacing:0px;"><tbody><tr><td style=3D"width=
+:600px;"><a href=3D"https://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&=
+strategy=3DPolanddiscount1090&site_id=3D112&locale_override=3D162~pl~PLN&mm=
+_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028=
+e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-=
+449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d=
+620a5cCHN1&_x_sid=3Dmain_banner_c_front_img_FRONT_IMAGE_2" target=3D"_blank=
+"><img height=3D"auto" src=3D"https://aimg.kwcdn.com/shark-push/1eac59eb26/=
+844ed1d3f41ca070f7c13147f135ca74.gif" style=3D"border:0;display:block;outli=
+ne:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width=
+=3D"600"></a></td></tr></tbody></table></td></tr></tbody></table></td></tr>=
+</tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td>=
+</tr></tbody></table></div><!--[if mso | IE]></td></tr></table></td></tr></=
+table><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></td></=
+tr></table><table align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" class=3D"email-block-outlook node-idx-content.children.[4]-outlook=
+ node-type-section-outlook" role=3D"presentation" style=3D"width:600px;" wi=
+dth=3D"600" ><tr><td style=3D"line-height:0px;font-size:0px;mso-line-height=
+-rule:exactly;"><![endif]--><div class=3D"email-block node-idx-content.chil=
+dren.[4] node-type-section" style=3D"margin:0px auto;max-width:600px;"><tab=
+le align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=
+=3D"presentation" style=3D"width:100%;"><tbody><tr><td style=3D"border:none=
+;direction:ltr;font-size:0px;padding:0px;text-align:center;"><!--[if mso | =
+IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0"><tr><td class=3D"" style=3D"vertical-align:top;width:600px;" ><![end=
+if]--><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-s=
+ize:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:t=
+op;width:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" rol=
+e=3D"presentation" style=3D"vertical-align:top;" width=3D"100%"><tbody><tr>=
+<td style=3D"font-size:0px;word-break:break-word;"><div style=3D"height:0px=
+;line-height:0px;">&#8202;</div></td></tr><tr><td align=3D"center" style=3D=
+"font-size:0px;padding:0px;word-break:break-word;"><table border=3D"0" cell=
+padding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"border-colla=
+pse:collapse;border-spacing:0px;"><tbody><tr><td style=3D"width:600px;"><a =
+href=3D"https://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&rule_id=3Dop=
+t1_36&main_goods_ids=3D%5B601101036432493%2C%20601101246698619%2C%206011000=
+95476818%2C%20601102328330131%2C%20601102507884385%2C%20601100155301362%5D&=
+floor_topic_cipher=3D3E906B639B2D1B9578B8474AAE0B831D&main_goods_img_codes=
+=3D%26151436%26%26%26%26-1%26_%26183951%26%26%26%26-1%26_%2662703%26%26%26%=
+26-1%26_%26328386%26%26%26%26-1%26_%26365459%26%26%26%26-1%26_%2686907%26%2=
+6%26%26-1%26&main_goods_prices=3D%5B3585%2C%205054%2C%204202%2C%202651%2C%2=
+06438%2C%209922%5D&scene=3Dclick_rec_pool&site_id=3D112&locale_override=3D1=
+62~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mm=
+id=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-9352578=
+58719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749=
+458b33af901d620a5cCHN1&_x_sid=3Dfloor_list_banner_1" target=3D"_blank"><img=
+ alt=3D" " height=3D"auto" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v=
+2/251122-2443804841.jpg?imageAuto/normal/id/bd0feb53-969d-44ce-8c33-7bb3ca9=
+0bcdf-0-c330kg/format/jpg" style=3D"border:0;display:block;outline:none;tex=
+t-decoration:none;height:auto;width:100%;font-size:13px;" width=3D"600"></a=
+></td></tr></tbody></table></td></tr><tr><td style=3D"font-size:0px;word-br=
+eak:break-word;"><div style=3D"height:0px;line-height:0px;">&#8202;</div></=
+td></tr><tr><td align=3D"center" style=3D"font-size:0px;padding:0;word-brea=
+k:break-word;"><table cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bo=
+rder=3D"0" style=3D"color:#000000;font-family:Graphik-medium, Graphik-mediu=
+m, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-serif;font-size:13px;=
+line-height:22px;table-layout:auto;width:100%;border:none;"><tr style=3D"wi=
+dth:100%"><td style=3D"width:33.33%;padding:0px 8.66px 0px 0px;line-height:=
+1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landing_goods.html?_bg=
+_fs=3D1&amp;goods_price=3D3585&amp;goods_img_code=3D%26151436%26%26%26%26-1=
+%26&amp;goods_id=3D601101036432493&amp;rule_id=3Dopt1_36&amp;_p_goodsid=3D6=
+01101036432493&amp;floor_topic_cipher=3D3E906B639B2D1B9578B8474AAE0B831D&am=
+p;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_=
+rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e=
+354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-4=
+49-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d6=
+20a5cCHN1&amp;_x_sid=3Dfloor_list_1_GOODS_LIST1" target=3D"_blank" rel=3D"n=
+oreferrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=
+=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251123-2697555970.jpg?imageA=
+uto/normal/id/bb45d4b4-defa-4904-a419-ad9d1a0abcd0-0-c330kg/format/jpg" sty=
+le=3D"border:0;display:inline;outline:none;text-decoration:none;height:auto=
+;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-fit:co=
+ntain" width=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 4.33px =
+0px 4.33px;line-height:1;font-size:0px"><a href=3D"https://app.temu.com/mbs=
+_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D5054&amp;goods_img_code=3D=
+%26183951%26%26%26%26-1%26&amp;goods_id=3D601101246698619&amp;rule_id=3Dopt=
+1_36&amp;_p_goodsid=3D601101246698619&amp;floor_topic_cipher=3D3E906B639B2D=
+1B9578B8474AAE0B831D&amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_ov=
+erride=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28o=
+AjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03=
+-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd=
+028e354749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list_1_GOODS_LIST1" tar=
+get=3D"_blank" rel=3D"noreferrer" style=3D"text-decoration:none"><img alt=
+=3D"" height=3D"292" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/2511=
+24-78788840.jpg?imageAuto/normal/id/686fed3c-02b6-413f-b93e-b2e1c19ee07c-0-=
+c330kg/format/jpg" style=3D"border:0;display:inline;outline:none;text-decor=
+ation:none;height:auto;width:100%;font-size:13px;overflow:hidden;white-spac=
+e:nowrap;object-fit:contain" width=3D"191"></a></td><td style=3D"width:33.3=
+3%;padding:0px 0px 0px 8.66px;line-height:1;font-size:0px"><a href=3D"https=
+://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D4202&am=
+p;goods_img_code=3D%2662703%26%26%26%26-1%26&amp;goods_id=3D601100095476818=
+&amp;rule_id=3Dopt1_36&amp;_p_goodsid=3D601100095476818&amp;floor_topic_cip=
+her=3D3E906B639B2D1B9578B8474AAE0B831D&amp;scene=3Dclick_rec_pool&amp;site_=
+id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfL=
+Nxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=
+=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=
+=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list=
+_1_GOODS_LIST1" target=3D"_blank" rel=3D"noreferrer" style=3D"text-decorati=
+on:none"><img alt=3D"" height=3D"292" src=3D"https://aid-eu.kwcdn.com/maleo=
+nn/static/v2/251124-3906995748.jpg?imageAuto/normal/id/a083dfa1-f356-4860-b=
+eb0-1789918726d4-0-c330kg/format/jpg" style=3D"border:0;display:inline;outl=
+ine:none;text-decoration:none;height:auto;width:100%;font-size:13px;overflo=
+w:hidden;white-space:nowrap;object-fit:contain" width=3D"191"></a></td></tr=
+><tr><td style=3D"padding:11.5px 0px 11.5px 0px;line-height:1;font-size:0px=
+" colSpan=3D"3"></td></tr><tr style=3D"width:100%"><td style=3D"width:33.33=
+%;padding:0px 8.66px 0px 0px;line-height:1;font-size:0px"><a href=3D"https:=
+//app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D2651&amp=
+;goods_img_code=3D%26328386%26%26%26%26-1%26&amp;goods_id=3D601102328330131=
+&amp;rule_id=3Dopt1_36&amp;_p_goodsid=3D601102328330131&amp;floor_topic_cip=
+her=3D3E906B639B2D1B9578B8474AAE0B831D&amp;scene=3Dclick_rec_pool&amp;site_=
+id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfL=
+Nxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=
+=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=
+=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list=
+_1_GOODS_LIST1" target=3D"_blank" rel=3D"noreferrer" style=3D"text-decorati=
+on:none"><img alt=3D"" height=3D"292" src=3D"https://aid-eu.kwcdn.com/maleo=
+nn/static/v2/251124-3150785408.jpg?imageAuto/normal/id/9241981a-f2ec-4f95-b=
+e80-610e39360eb0-0-c330kg/format/jpg" style=3D"border:0;display:inline;outl=
+ine:none;text-decoration:none;height:auto;width:100%;font-size:13px;overflo=
+w:hidden;white-space:nowrap;object-fit:contain" width=3D"191"></a></td><td =
+style=3D"width:33.33%;padding:0px 4.33px 0px 4.33px;line-height:1;font-size=
+:0px"><a href=3D"https://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp=
+;goods_price=3D6438&amp;goods_img_code=3D%26365459%26%26%26%26-1%26&amp;goo=
+ds_id=3D601102507884385&amp;rule_id=3Dopt1_36&amp;_p_goodsid=3D601102507884=
+385&amp;floor_topic_cipher=3D3E906B639B2D1B9578B8474AAE0B831D&amp;scene=3Dc=
+lick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI=
+2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b3=
+3af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r=
+&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&a=
+mp;_x_sid=3Dfloor_list_1_GOODS_LIST1" target=3D"_blank" rel=3D"noreferrer" =
+style=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=3D"https://=
+aid-eu.kwcdn.com/maleonn/static/v2/251124-2590756951.jpg?imageAuto/normal/i=
+d/b4e27ee7-5148-4e7e-a578-75939d079b16-0-c330kg/format/jpg" style=3D"border=
+:0;display:inline;outline:none;text-decoration:none;height:auto;width:100%;=
+font-size:13px;overflow:hidden;white-space:nowrap;object-fit:contain" width=
+=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 0px 0px 8.66px;line=
+-height:1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landing_goods.=
+html?_bg_fs=3D1&amp;goods_price=3D9922&amp;goods_img_code=3D%2686907%26%26%=
+26%26-1%26&amp;goods_id=3D601100155301362&amp;rule_id=3Dopt1_36&amp;_p_good=
+sid=3D601100155301362&amp;floor_topic_cipher=3D3E906B639B2D1B9578B8474AAE0B=
+831D&amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~=
+PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D8=
+0cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-9352578587196=
+82561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33=
+af901d620a5cCHN1&amp;_x_sid=3Dfloor_list_1_GOODS_LIST1" target=3D"_blank" r=
+el=3D"noreferrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"29=
+2" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251124-3227067654.jpg?=
+imageAuto/normal/id/ca81a427-32e1-4d06-8b0e-42e40ab89896-0-c330kg/format/jp=
+g" style=3D"border:0;display:inline;outline:none;text-decoration:none;heigh=
+t:auto;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-=
+fit:contain" width=3D"191"></a></td></tr></table></td></tr><tr><td style=3D=
+"font-size:0px;word-break:break-word;"><div style=3D"height:0px;line-height=
+:0px;">&#8202;</div></td></tr><tr><td align=3D"center" style=3D"font-size:0=
+px;padding:0px;word-break:break-word;"><table border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" role=3D"presentation" style=3D"border-collapse:collapse=
+;border-spacing:0px;"><tbody><tr><td style=3D"width:600px;"><a href=3D"http=
+s://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&rule_id=3Dprice_9999&mai=
+n_goods_ids=3D%5B601102814262460%2C%20601102236992202%2C%20601100966732956%=
+2C%20601100796024786%2C%20601100414961293%2C%20601101236392840%5D&floor_top=
+ic_cipher=3D193D33F5A83CE90932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51D=
+B&main_goods_img_codes=3D%26400780%26%26%26%26-1%26_%26396201%26%26%26%26-1=
+%26_%26219994%26%26%26%26-1%26_%26142483%26%26%26%26-1%26_17594732913234%26=
+120097%26%26%26%26-1%26_%26213104%26%26%26%26-1%26&main_goods_prices=3D%5B9=
+224%2C%207013%2C%206981%2C%206728%2C%207251%2C%206029%5D&scene=3Dclick_rec_=
+pool&site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlG=
+eWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5c=
+CHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=
+=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&_x_sid=3Dflo=
+or_list_banner_2" target=3D"_blank"><img alt=3D" " height=3D"auto" src=3D"h=
+ttps://aid-eu.kwcdn.com/maleonn/static/v2/251124-3284146105.jpg?imageAuto/n=
+ormal/id/0965e7fb-7cde-4144-a8ff-689c5819a277-0-c330kg/format/jpg" style=3D=
+"border:0;display:block;outline:none;text-decoration:none;height:auto;width=
+:100%;font-size:13px;" width=3D"600"></a></td></tr></tbody></table></td></t=
+r><tr><td style=3D"font-size:0px;word-break:break-word;"><div style=3D"heig=
+ht:0px;line-height:0px;">&#8202;</div></td></tr><tr><td align=3D"center" st=
+yle=3D"font-size:0px;padding:0;word-break:break-word;"><table cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0" style=3D"color:#000000=
+;font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, He=
+lvetica, Arial, sans-serif;font-size:13px;line-height:22px;table-layout:aut=
+o;width:100%;border:none;"><tr style=3D"width:100%"><td style=3D"width:33.3=
+3%;padding:0px 8.66px 0px 0px;line-height:1;font-size:0px"><a href=3D"https=
+://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D9224&am=
+p;goods_img_code=3D%26400780%26%26%26%26-1%26&amp;goods_id=3D60110281426246=
+0&amp;rule_id=3Dprice_9999&amp;_p_goodsid=3D601102814262460&amp;floor_topic=
+_cipher=3D193D33F5A83CE90932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51DB&=
+amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&m=
+m_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd02=
+8e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561=
+-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901=
+d620a5cCHN1&amp;_x_sid=3Dfloor_list_2_GOODS_LIST2" target=3D"_blank" rel=3D=
+"noreferrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"292" sr=
+c=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251123-2071998942.jpg?image=
+Auto/normal/id/dd0783f3-dfba-4c65-bdbc-feabfcc3c693-0-c330kg/format/jpg" st=
+yle=3D"border:0;display:inline;outline:none;text-decoration:none;height:aut=
+o;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-fit:c=
+ontain" width=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 4.33px=
+ 0px 4.33px;line-height:1;font-size:0px"><a href=3D"https://app.temu.com/mb=
+s_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D7013&amp;goods_img_code=
+=3D%26396201%26%26%26%26-1%26&amp;goods_id=3D601102236992202&amp;rule_id=3D=
+price_9999&amp;_p_goodsid=3D601102236992202&amp;floor_topic_cipher=3D193D33=
+F5A83CE90932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51DB&amp;scene=3Dclic=
+k_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WR=
+IIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af=
+901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p=
+_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;=
+_x_sid=3Dfloor_list_2_GOODS_LIST2" target=3D"_blank" rel=3D"noreferrer" sty=
+le=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=3D"https://aid=
+-eu.kwcdn.com/maleonn/static/v2/251124-608420975.jpg?imageAuto/normal/id/1c=
+6f8a34-0efd-4949-a481-c2a578df9a68-0-c330kg/format/jpg" style=3D"border:0;d=
+isplay:inline;outline:none;text-decoration:none;height:auto;width:100%;font=
+-size:13px;overflow:hidden;white-space:nowrap;object-fit:contain" width=3D"=
+191"></a></td><td style=3D"width:33.33%;padding:0px 0px 0px 8.66px;line-hei=
+ght:1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landing_goods.html=
+?_bg_fs=3D1&amp;goods_price=3D6981&amp;goods_img_code=3D%26219994%26%26%26%=
+26-1%26&amp;goods_id=3D601100966732956&amp;rule_id=3Dprice_9999&amp;_p_good=
+sid=3D601100966732956&amp;floor_topic_cipher=3D193D33F5A83CE90932A138EDDC33=
+0879F89BC6491ED581F4DFB854FDFDEC51DB&amp;scene=3Dclick_rec_pool&amp;site_id=
+=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNx=
+jasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=
+=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=
+=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list=
+_2_GOODS_LIST2" target=3D"_blank" rel=3D"noreferrer" style=3D"text-decorati=
+on:none"><img alt=3D"" height=3D"292" src=3D"https://aid-eu.kwcdn.com/maleo=
+nn/static/v2/251124-43215457.jpg?imageAuto/normal/id/e4293eb7-38f2-4986-86a=
+a-597658dcc4b9-0-c330kg/format/jpg" style=3D"border:0;display:inline;outlin=
+e:none;text-decoration:none;height:auto;width:100%;font-size:13px;overflow:=
+hidden;white-space:nowrap;object-fit:contain" width=3D"191"></a></td></tr><=
+tr><td style=3D"padding:11.5px 0px 11.5px 0px;line-height:1;font-size:0px" =
+colSpan=3D"3"></td></tr><tr style=3D"width:100%"><td style=3D"width:33.33%;=
+padding:0px 8.66px 0px 0px;line-height:1;font-size:0px"><a href=3D"https://=
+app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D6728&amp;g=
+oods_img_code=3D%26142483%26%26%26%26-1%26&amp;goods_id=3D601100796024786&a=
+mp;rule_id=3Dprice_9999&amp;_p_goodsid=3D601100796024786&amp;floor_topic_ci=
+pher=3D193D33F5A83CE90932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51DB&amp=
+;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_r=
+id=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e3=
+54749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-44=
+9-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d62=
+0a5cCHN1&amp;_x_sid=3Dfloor_list_2_GOODS_LIST2" target=3D"_blank" rel=3D"no=
+referrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=
+=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251124-1820158075.jpg?imageA=
+uto/normal/id/61948c21-3f89-4aca-b3cb-81d00980b515-0-c330kg/format/jpg" sty=
+le=3D"border:0;display:inline;outline:none;text-decoration:none;height:auto=
+;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-fit:co=
+ntain" width=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 4.33px =
+0px 4.33px;line-height:1;font-size:0px"><a href=3D"https://app.temu.com/mbs=
+_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D7251&amp;goods_img_code=3D=
+17594732913234%26120097%26%26%26%26-1%26&amp;goods_id=3D601100414961293&amp=
+;rule_id=3Dprice_9999&amp;_p_goodsid=3D601100414961293&amp;floor_topic_ciph=
+er=3D193D33F5A83CE90932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51DB&amp;s=
+cene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=
+=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354=
+749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-=
+rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a=
+5cCHN1&amp;_x_sid=3Dfloor_list_2_GOODS_LIST2" target=3D"_blank" rel=3D"nore=
+ferrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=3D"=
+https://aid-eu.kwcdn.com/maleonn/static/v2/251123-1096997801.jpg?imageAuto/=
+normal/id/70ddb82b-1d8a-44e9-955f-66f67a97e620-0-c330kg/format/jpg" style=
+=3D"border:0;display:inline;outline:none;text-decoration:none;height:auto;w=
+idth:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-fit:cont=
+ain" width=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 0px 0px 8=
+=2E66px;line-height:1;font-size:0px"><=
+a href=3D"https://app.temu.com/mbs_land=
+ing_goods.html?_bg_fs=3D1&amp;goods_price=3D6029&amp;goods_img_code=3D%2621=
+3104%26%26%26%26-1%26&amp;goods_id=3D601101236392840&amp;rule_id=3Dprice_99=
+99&amp;_p_goodsid=3D601101236392840&amp;floor_topic_cipher=3D193D33F5A83CE9=
+0932A138EDDC330879F89BC6491ED581F4DFB854FDFDEC51DB&amp;scene=3Dclick_rec_po=
+ol&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TG=
+lGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a=
+5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=
+=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_sid=
+=3Dfloor_list_2_GOODS_LIST2" target=3D"_blank" rel=3D"noreferrer" style=3D"=
+text-decoration:none"><img alt=3D"" height=3D"292" src=3D"https://aid-eu.kw=
+cdn.com/maleonn/static/v2/251123-1238601096.jpg?imageAuto/normal/id/323282a=
+d-a96e-4c2b-a59e-3a751ce6f057-0-c330kg/format/jpg" style=3D"border:0;displa=
+y:inline;outline:none;text-decoration:none;height:auto;width:100%;font-size=
+:13px;overflow:hidden;white-space:nowrap;object-fit:contain" width=3D"191">=
+</a></td></tr></table></td></tr><tr><td style=3D"font-size:0px;word-break:b=
+reak-word;"><div style=3D"height:0px;line-height:0px;">&#8202;</div></td></=
+tr><tr><td align=3D"center" style=3D"font-size:0px;padding:0px;word-break:b=
+reak-word;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D=
+"presentation" style=3D"border-collapse:collapse;border-spacing:0px;"><tbod=
+y><tr><td style=3D"width:600px;"><a href=3D"https://app.temu.com/mbs_landin=
+g_goods.html?_bg_fs=3D1&rule_id=3Dalmost_sold_out_1000&main_goods_ids=3D%5B=
+601104152257289%2C%20601099572875327%2C%20601103131356542%2C%20601100659281=
+219%2C%20601101957613452%2C%20601103625648470%5D&floor_topic_cipher=3D17FBC=
+DDCF5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA4D8E39&main_goods_img_=
+codes=3D%2624660005311%26%26%26%26-1%26_%263698%26%26%26%26-1%26_%26435647%=
+26%26%26%26-1%26_%26124382%26%26%26%26-1%26_%26275553%26%26%26%26-1%26_%262=
+0969078948%26%26%26%26-1%26&main_goods_prices=3D%5B2821%2C%203676%2C%204711=
+%2C%2010030%2C%202595%2C%204065%5D&scene=3Dclick_rec_pool&site_id=3D112&loc=
+ale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA=
+7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251=
+125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=
+=3D80cd028e354749458b33af901d620a5cCHN1&_x_sid=3Dfloor_list_banner_3" targe=
+t=3D"_blank"><img alt=3D" " height=3D"auto" src=3D"https://aid-eu.kwcdn.com=
+/maleonn/static/v2/251123-719630893.jpg?imageAuto/normal/id/31bf197d-c784-4=
+328-b36e-9220a1ead4e5-0-c330kg/format/jpg" style=3D"border:0;display:block;=
+outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" w=
+idth=3D"600"></a></td></tr></tbody></table></td></tr><tr><td style=3D"font-=
+size:0px;word-break:break-word;"><div style=3D"height:0px;line-height:0px;"=
+>&#8202;</div></td></tr><tr><td align=3D"center" style=3D"font-size:0px;pad=
+ding:0;word-break:break-word;"><table cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" border=3D"0" style=3D"color:#000000;font-family:Graphik-mediu=
+m, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-serif=
+;font-size:13px;line-height:22px;table-layout:auto;width:100%;border:none;"=
+><tr style=3D"width:100%"><td style=3D"width:33.33%;padding:0px 8.66px 0px =
+0px;line-height:1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landin=
+g_goods.html?_bg_fs=3D1&amp;goods_price=3D2821&amp;goods_img_code=3D%262466=
+0005311%26%26%26%26-1%26&amp;goods_id=3D601104152257289&amp;rule_id=3Dalmos=
+t_sold_out_1000&amp;_p_goodsid=3D601104152257289&amp;floor_topic_cipher=3D1=
+7FBCDDCF5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA4D8E39&amp;scene=
+=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1=
+-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e3547494=
+58b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFo=
+Vu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCH=
+N1&amp;_x_sid=3Dfloor_list_3_GOODS_LIST3" target=3D"_blank" rel=3D"noreferr=
+er" style=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=3D"http=
+s://aid-eu.kwcdn.com/maleonn/static/v2/251123-1870768768.jpg?imageAuto/norm=
+al/id/7a6ab5c6-f9d6-4f7b-b0fa-ebc46b35f004-0-c330kg/format/jpg" style=3D"bo=
+rder:0;display:inline;outline:none;text-decoration:none;height:auto;width:1=
+00%;font-size:13px;overflow:hidden;white-space:nowrap;object-fit:contain" w=
+idth=3D"191"></a></td><td style=3D"width:33.33%;padding:0px 4.33px 0px 4.33=
+px;line-height:1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landing=
+_goods.html?_bg_fs=3D1&amp;goods_price=3D3676&amp;goods_img_code=3D%263698%=
+26%26%26%26-1%26&amp;goods_id=3D601099572875327&amp;rule_id=3Dalmost_sold_o=
+ut_1000&amp;_p_goodsid=3D601099572875327&amp;floor_topic_cipher=3D17FBCDDCF=
+5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA4D8E39&amp;scene=3Dclick_r=
+ec_pool&amp;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIW=
+mF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901=
+d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_la=
+nding=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_=
+sid=3Dfloor_list_3_GOODS_LIST3" target=3D"_blank" rel=3D"noreferrer" style=
+=3D"text-decoration:none"><img alt=3D"" height=3D"292" src=3D"https://aid-e=
+u.kwcdn.com/maleonn/static/v2/251124-2648114811.jpg?imageAuto/normal/id/a83=
+6b1a4-02e1-4ae7-9935-99378cf0cb3e-0-c330kg/format/jpg" style=3D"border:0;di=
+splay:inline;outline:none;text-decoration:none;height:auto;width:100%;font-=
+size:13px;overflow:hidden;white-space:nowrap;object-fit:contain" width=3D"1=
+91"></a></td><td style=3D"width:33.33%;padding:0px 0px 0px 8.66px;line-heig=
+ht:1;font-size:0px"><a href=3D"https://app.temu.com/mbs_landing_goods.html?=
+_bg_fs=3D1&amp;goods_price=3D4711&amp;goods_img_code=3D%26435647%26%26%26%2=
+6-1%26&amp;goods_id=3D601103131356542&amp;rule_id=3Dalmost_sold_out_1000&am=
+p;_p_goodsid=3D601103131356542&amp;floor_topic_cipher=3D17FBCDDCF5A65CFB1AB=
+BC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA4D8E39&amp;scene=3Dclick_rec_pool&am=
+p;site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWE=
+aEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b33af901d620a5cCHN=
+1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7r&_p_landing=3D1&=
+_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloo=
+r_list_3_GOODS_LIST3" target=3D"_blank" rel=3D"noreferrer" style=3D"text-de=
+coration:none"><img alt=3D"" height=3D"292" src=3D"https://aid-eu.kwcdn.com=
+/maleonn/static/v2/251124-57438503.jpg?imageAuto/normal/id/a67c67d8-d60e-45=
+22-9490-d699a355ac4a-0-c330kg/format/jpg" style=3D"border:0;display:inline;=
+outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;ove=
+rflow:hidden;white-space:nowrap;object-fit:contain" width=3D"191"></a></td>=
+</tr><tr><td style=3D"padding:11.5px 0px 11.5px 0px;line-height:1;font-size=
+:0px" colSpan=3D"3"></td></tr><tr style=3D"width:100%"><td style=3D"width:3=
+3.33%;padding:0px 8.66px 0px 0px;line-height:1;font-size:0px"><a href=3D"ht=
+tps://app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D1003=
+0&amp;goods_img_code=3D%26124382%26%26%26%26-1%26&amp;goods_id=3D6011006592=
+81219&amp;rule_id=3Dalmost_sold_out_1000&amp;_p_goodsid=3D601100659281219&a=
+mp;floor_topic_cipher=3D17FBCDDCF5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FE=
+C0A8DDA4D8E39&amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=
+=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_=
+x_mmid=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935=
+257858719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e35=
+4749458b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list_3_GOODS_LIST3" target=3D=
+"_blank" rel=3D"noreferrer" style=3D"text-decoration:none"><img alt=3D"" he=
+ight=3D"292" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251124-17205=
+67756.jpg?imageAuto/normal/id/91e16d30-4e75-44f4-9a4a-e987c0f08a43-0-c330kg=
+/format/jpg" style=3D"border:0;display:inline;outline:none;text-decoration:=
+none;height:auto;width:100%;font-size:13px;overflow:hidden;white-space:nowr=
+ap;object-fit:contain" width=3D"191"></a></td><td style=3D"width:33.33%;pad=
+ding:0px 4.33px 0px 4.33px;line-height:1;font-size:0px"><a href=3D"https://=
+app.temu.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D2595&amp;g=
+oods_img_code=3D%26275553%26%26%26%26-1%26&amp;goods_id=3D601101957613452&a=
+mp;rule_id=3Dalmost_sold_out_1000&amp;_p_goodsid=3D601101957613452&amp;floo=
+r_topic_cipher=3D17FBCDDCF5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA=
+4D8E39&amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~p=
+l~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=
+=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858=
+719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e35474945=
+8b33af901d620a5cCHN1&amp;_x_sid=3Dfloor_list_3_GOODS_LIST3" target=3D"_blan=
+k" rel=3D"noreferrer" style=3D"text-decoration:none"><img alt=3D"" height=
+=3D"292" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251124-313704671=
+7.jpg?imageAuto/normal/id/8555143c-61d2-40b0-8040-8873c9cd0567-0-c330kg/for=
+mat/jpg" style=3D"border:0;display:inline;outline:none;text-decoration:none=
+;height:auto;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;o=
+bject-fit:contain" width=3D"191"></a></td><td style=3D"width:33.33%;padding=
+:0px 0px 0px 8.66px;line-height:1;font-size:0px"><a href=3D"https://app.tem=
+u.com/mbs_landing_goods.html?_bg_fs=3D1&amp;goods_price=3D4065&amp;goods_im=
+g_code=3D%2620969078948%26%26%26%26-1%26&amp;goods_id=3D601103625648470&amp=
+;rule_id=3Dalmost_sold_out_1000&amp;_p_goodsid=3D601103625648470&amp;floor_=
+topic_cipher=3D17FBCDDCF5A65CFB1ABBC7C2D70424FF82C43EBE1C9AE5E33FEC0A8DDA4D=
+8E39&amp;scene=3Dclick_rec_pool&amp;site_id=3D112&locale_override=3D162~pl~=
+PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D8=
+0cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-9352578587196=
+82561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33=
+af901d620a5cCHN1&amp;_x_sid=3Dfloor_list_3_GOODS_LIST3" target=3D"_blank" r=
+el=3D"noreferrer" style=3D"text-decoration:none"><img alt=3D"" height=3D"29=
+2" src=3D"https://aid-eu.kwcdn.com/maleonn/static/v2/251124-2160937663.jpg?=
+imageAuto/normal/id/886c4339-b6e9-48ae-a01e-83a82b4c2563-0-c330kg/format/jp=
+g" style=3D"border:0;display:inline;outline:none;text-decoration:none;heigh=
+t:auto;width:100%;font-size:13px;overflow:hidden;white-space:nowrap;object-=
+fit:contain" width=3D"191"></a></td></tr></table></td></tr></tbody></table>=
+</div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody></t=
+able></div><!--[if mso | IE]></td></tr></table><table align=3D"center" bord=
+er=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"presentatio=
+n" style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height:0px;f=
+ont-size:0px;mso-line-height-rule:exactly;"><![endif]--><div style=3D"margi=
+n:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;"><tbo=
+dy><tr><td style=3D"direction:ltr;font-size:0px;padding:0px;text-align:left=
+;"><!--[if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0"><tr><td class=3D"" style=3D"vertical-align:top;wid=
+th:600px;" ><![endif]--><div class=3D"mj-column-per-100 mj-outlook-group-fi=
+x" style=3D"font-size:0px;text-align:left;direction:ltr;display:inline-bloc=
+k;vertical-align:top;width:100%;"><table border=3D"0" cellpadding=3D"0" cel=
+lspacing=3D"0" role=3D"presentation" style=3D"vertical-align:top;" width=3D=
+"100%"><tbody><tr><td style=3D"font-size:0px;padding:   ;word-break:break-w=
+ord;"><div style=3D"height:10px;line-height:10px;">&#8202;</div></td></tr><=
+/tbody></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td><=
+/tr></tbody></table></div><!--[if mso | IE]></td></tr></table><table align=
+=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"email=
+-block-outlook node-idx-content.children.[6]-outlook node-type-wrapper-outl=
+ook" role=3D"presentation" style=3D"width:600px;" width=3D"600" ><tr><td st=
+yle=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endi=
+f]--><div class=3D"email-block node-idx-content.children.[6] node-type-wrap=
+per" style=3D"margin:0px auto;max-width:600px;"><table align=3D"center" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=
+=3D"width:100%;"><tbody><tr><td style=3D"border:none;direction:ltr;font-siz=
+e:0px;padding:0px 0px 0px 0px;text-align:center;"><!--[if mso | IE]><table =
+role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr>=
+<td class=3D"" style=3D"vertical-align:top;width:600px;" ><![endif]--><div =
+class=3D"mj-column-per-100 mj-outlook-group-fix" style=3D"font-size:0px;tex=
+t-align:left;direction:ltr;display:inline-block;vertical-align:top;width:10=
+0%;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presen=
+tation" width=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0=
+px 0px 0px 0px;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" ro=
+le=3D"presentation" width=3D"100%"><tbody><tr><td align=3D"center" style=3D=
+"font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;"><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"=
+border-collapse:collapse;border-spacing:0px;"><tbody><tr><td style=3D"width=
+:600px;"><a href=3D"https://www.temu.com/download.html?_x_campaign=3Dauto_s=
+end_mail&_x_cid=3Dauto_send_mail_1030&site_id=3D112&locale_override=3D162~p=
+l~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_p_landin=
+g=3D1&_x_src=3Dmail&_x_sid=3Ddownload_model" target=3D"_blank"><img height=
+=3D"auto" src=3D"https://aimg.kwcdn.com/shark-push/1e1918b3850/30f4e8252bef=
+a1e2b94bf6f26ca7192c.gif" style=3D"border:0;display:block;outline:none;text=
+-decoration:none;height:auto;width:100%;font-size:13px;" width=3D"600"></a>=
+</td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></tab=
+le></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></tbody>=
+</table></div><!--[if mso | IE]></td></tr></table><table align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"email-block-outloo=
+k node-idx-content.children.[7]-outlook node-type-section-outlook" role=3D"=
+presentation" style=3D"width:600px;" width=3D"600" bgcolor=3D"#F9F9F9" ><tr=
+><td style=3D"line-height:0px;font-size:0px;mso-line-height-rule:exactly;">=
+<![endif]--><div class=3D"email-block node-idx-content.children.[7] node-ty=
+pe-section" style=3D"background:#F9F9F9;background-color:#F9F9F9;margin:0px=
+ auto;max-width:600px;"><table align=3D"center" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" role=3D"presentation" style=3D"background:#F9F9F9;bac=
+kground-color:#F9F9F9;width:100%;"><tbody><tr><td style=3D"border:none;dire=
+ction:ltr;font-size:0px;padding:16px 0px 24px 0px;text-align:center;"><!--[=
+if mso | IE]><table role=3D"presentation" border=3D"0" cellpadding=3D"0" ce=
+llspacing=3D"0"><tr><td class=3D"" style=3D"vertical-align:top;width:600px;=
+" ><![endif]--><div class=3D"mj-column-per-100 mj-outlook-group-fix" style=
+=3D"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertic=
+al-align:top;width:100%;"><table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td style=3D"border:=
+none;vertical-align:top;padding:0px;"><table border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" role=3D"presentation" width=3D"100%"><tbody><tr><td alig=
+n=3D"center" style=3D"font-size:0px;padding:0px;word-break:break-word;"><di=
+v style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue=
+&#x27;, Helvetica, Arial, sans-serif;font-size:16px;font-weight:500;line-he=
+ight:1;text-align:center;color:#000000;"><span style=3D"color:rgba(0,0,0);f=
+ont-weight:500;font-size:16px" dir=3D"ltr">Znajd=C5=BA&nbsp;&nbsp;nas&nbsp;=
+&nbsp;na</span></div></td></tr><tr><td style=3D"font-size:0px;padding:0px 0=
+px 0px 0px;word-break:break-word;"><!--[if mso | IE]><table align=3D"center=
+" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"" role=3D"prese=
+ntation" style=3D"width:600px;" width=3D"600" ><tr><td style=3D"line-height=
+:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]--><div style=3D=
+"margin:0px auto;max-width:600px;"><table align=3D"center" border=3D"0" cel=
+lpadding=3D"0" cellspacing=3D"0" role=3D"presentation" style=3D"width:100%;=
+"><tbody><tr><td style=3D"border:none;direction:ltr;font-size:0px;padding:0=
+px 0px 0px 0px;text-align:center;"><!--[if mso | IE]><table role=3D"present=
+ation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tr><td class=3D"" =
+style=3D"vertical-align:top;width:600px;" ><![endif]--><div class=3D"mj-col=
+umn-per-100 mj-outlook-group-fix" style=3D"font-size:0px;text-align:left;di=
+rection:ltr;display:inline-block;vertical-align:top;width:100%;"><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"presentation" width=
+=3D"100%"><tbody><tr><td style=3D"vertical-align:top;padding:0px 0px 0px 0p=
+x;"><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"present=
+ation" width=3D"100%"><tbody><tr><td align=3D"center" style=3D"font-size:0p=
+x;padding:0;word-break:break-word;"><table cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" border=3D"0" style=3D"color:#000000;font-family:Graphik-=
+medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans-=
+serif;font-size:13px;line-height:22px;table-layout:auto;width:100%;border:n=
+one;"><tr style=3D"width:100%"><td style=3D"width:43.75%;padding:14px 0 18p=
+x 0;line-height:1;font-size:0px;text-align:center"><a target=3D"_blank" hre=
+f=3D"https://www.facebook.com/shoptemu/" rel=3D"noreferrer"><img alt=3D"" h=
+eight=3D"27" style=3D"width:100%;height:auto;display:block;border:0;text-de=
+coration:none;outline:none;object-fit:contain" src=3D"https://aimg.kwcdn.co=
+m/upload_aimg/upload_aimg/fb2x.png.slim.png"></a></td><td style=3D"width:12=
+=2E5%;padding:14px 0 18px 0;line-height=
+:1;font-size:0px;text-align:center"><a=
+ target=3D"_blank" href=3D"https://www.instagram.com/temu/" rel=3D"noreferr=
+er"><img alt=3D"" height=3D"27" style=3D"width:100%;height:auto;display:blo=
+ck;border:0;text-decoration:none;outline:none;object-fit:contain" src=3D"ht=
+tps://aimg.kwcdn.com/upload_aimg/upload_aimg/in2x.png.slim.png"></a></td><t=
+d style=3D"width:43.75%;padding:14px 0 18px 0;line-height:1;font-size:0px;t=
+ext-align:center"><a target=3D"_blank" href=3D"https://twitter.com/shoptemu=
+" rel=3D"noreferrer"><img alt=3D"" height=3D"27" style=3D"width:100%;height=
+:auto;display:block;border:0;text-decoration:none;outline:none;object-fit:c=
+ontain" src=3D"https://aimg.kwcdn.com/upload_aimg/upload_aimg/tw2x.png.slim=
+=2Epng"></a></td></tr></table></td></tr=
+></tbody></table></td></tr></tbody></t=
+able></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr></tbod=
+y></table></div><!--[if mso | IE]></td></tr></table><![endif]--></td></tr><=
+tr><td align=3D"center" style=3D"font-size:0px;padding:0px;word-break:break=
+-word;"><div style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;Hel=
+vetica Neue&#x27;, Helvetica, Arial, sans-serif;font-size:10px;font-weight:=
+400;line-height:1.4;text-align:center;color:rgba(0,0,0,0.7);"><span style=
+=3D"color:rgba(0,0,0,0.7);font-size:10px;line-height:1.4" dir=3D"ltr">UWAGA=
+: Jest to automatycznie wygenerowana wiadomo=C5=9B=C4=87 e-mail, prosimy ni=
+e odpowiada=C4=87.</span></div></td></tr><tr><td align=3D"center" style=3D"=
+font-size:0px;padding:0px;word-break:break-word;"><div style=3D"font-family=
+:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica, Ari=
+al, sans-serif;font-size:10px;font-weight:400;line-height:1.4;text-align:ce=
+nter;color:rgba(0,0,0,0.7);"><span style=3D"color:rgba(0,0,0,0.7);font-size=
+:10px;line-height:1.4" dir=3D"ltr">Adres biura: First Floor, 25 St Stephens=
+ Green, Dublin 2, Ireland</span></div></td></tr><tr><td align=3D"center" st=
+yle=3D"font-size:0px;padding:0px;word-break:break-word;"><div style=3D"font=
+-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helveti=
+ca, Arial, sans-serif;font-size:10px;font-weight:400;line-height:1.4;text-a=
+lign:center;color:rgba(0,0,0,0.7);"><span style=3D"color:rgba(0,0,0,0.7);fo=
+nt-size:10px;line-height:1.4" dir=3D"ltr"><span style=3D"color:#FB7701;font=
+-size:10px">=C2=A0Pod tym adresem nie przyjmujemy zwrot=C3=B3w produkt=C3=
+=B3w.</span></span></div></td></tr><tr><td align=3D"center" style=3D"font-s=
+ize:0px;padding:0;word-break:break-word;"><div style=3D"font-family:Graphik=
+-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetica, Arial, sans=
+-serif;font-size:10px;font-weight:400;line-height:1.4;text-align:center;col=
+or:rgba(0,0,0,0.7);"><span style=3D"color:rgba(0,0,0,0.7);font-size:10px;li=
+ne-height:1.4" dir=3D"ltr">Je=C5=9Bli chcesz zwr=C3=B3ci=C4=87 produkty, po=
+pro=C5=9B o zwrot i u=C5=BCyj etykiety Temu.</span></div></td></tr><tr><td =
+align=3D"center" style=3D"font-size:0px;padding:0;word-break:break-word;"><=
+div style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica Ne=
+ue&#x27;, Helvetica, Arial, sans-serif;font-size:10px;font-weight:400;line-=
+height:1.4;text-align:center;color:rgba(0,0,0,0.7);"><a dir=3D"ltr" href=3D=
+"https://app.temu.com/cmsg_transit.html?_cmsg_biz=3D9004&amp;_cmsg_channel=
+=3Dmail&amp;_cmsg_locale=3D162~pl~PLN&amp;site_id=3D112&locale_override=3D1=
+62~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_p_la=
+nding=3D1&_x_src=3Dmail" style=3D"color:#FB7701;text-decoration:underline;f=
+ont-size:10px">Kliknij, aby wy=C5=9Bwietli=C4=87 wi=C4=99cej szczeg=C3=B3=
+=C5=82=C3=B3w.</a></div></td></tr><tr><td align=3D"center" style=3D"font-si=
+ze:0px;padding:12px 0px 0px 0px;word-break:break-word;"><div style=3D"font-=
+family:Graphik-medium, Graphik-medium, &#x27;Helvetica Neue&#x27;, Helvetic=
+a, Arial, sans-serif;font-size:10px;font-weight:400;line-height:1.4;text-al=
+ign:center;color:rgba(0,0,0,0.7);"><span style=3D"color:rgba(0,0,0,0.7);lin=
+e-height:1.4;font-size:10px" dir=3D"ltr">W razie jakichkolwiek pyta=C5=84 p=
+rosimy o kontakt z <a href=3D"https://www.temu.com/support-center.html?site=
+_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4Wf=
+LNxjasyqe6EmA7Rz28oAjAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dfooting_s=
+upport" style=3D"color:rgba(0,0,0,0.7);text-decoration:underline">dzia=C5=
+=82em obs=C5=82ugi klienta.</a></span></div></td></tr><tr><td align=3D"cent=
+er" style=3D"font-size:0px;padding:12px 0px 0px 0px;word-break:break-word;"=
+><div style=3D"font-family:Graphik-medium, Graphik-medium, &#x27;Helvetica =
+Neue&#x27;, Helvetica, Arial, sans-serif;font-size:13px;font-weight:400;lin=
+e-height:22px;text-align:center;color:rgba(0,0,0,0.9);"><span dir=3D"ltr"><=
+a href=3D"https://www.temu.com/bgp_private_policy.html?site_id=3D112&locale=
+_override=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz=
+28oAjAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dfooting_privacy" style=3D=
+"font-size:10px;color:rgba(0,0,0,0.9);text-decoration:underline;line-height=
+:12px">Polityka prywatno=C5=9Bci i plik=C3=B3w cookie</a><span style=3D"fon=
+t-size:10px;color:rgba(0,0,0,0.9);line-height:12px">=C2=A0|=C2=A0</span><a =
+href=3D"https://www.temu.com/bgp_terms_policy.html?site_id=3D112&locale_ove=
+rride=3D162~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oA=
+jAC&_p_landing=3D1&_x_src=3Dmail&amp;_x_sid=3Dfooting_conditions" style=3D"=
+font-size:10px;color:rgba(0,0,0,0.9);text-decoration:underline;line-height:=
+12px">Regulamin</a><span style=3D"font-size:10px;color:rgba(0,0,0,0.9);line=
+-height:12px">=C2=A0|=C2=A0</span><a href=3D"https://www.temu.com/bgms_unsu=
+bscribe_email.html?site_id=3D112&locale_override=3D162~pl~PLN&mm_rid=3D1-Cg=
+I2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mmid=3D80cd028e354749458b=
+33af901d620a5cCHN1&msgid=3D162-20251125-03-B-935257858719682561-449-rmFoVu7=
+r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749458b33af901d620a5cCHN1&=
+amp;_x_sid=3Dfooting_unsubscribe&amp;locale_exemption_scene=3Dunsubscribe" =
+style=3D"font-size:10px;color:rgba(0,0,0,0.9);text-decoration:underline;lin=
+e-height:12px">Zrezygnuj z subskrypcji</a><span style=3D"font-size:10px;col=
+or:rgba(0,0,0,0.9);line-height:12px">=C2=A0|=C2=A0</span><a href=3D"https:/=
+/www.temu.com/bgms_unsubscribe_email.html?site_id=3D112&locale_override=3D1=
+62~pl~PLN&mm_rid=3D1-CgI2WRIIWmF0TGlGeWEaEH4WfLNxjasyqe6EmA7Rz28oAjAC&_x_mm=
+id=3D80cd028e354749458b33af901d620a5cCHN1&msgid=3D162-20251125-03-B-9352578=
+58719682561-449-rmFoVu7r&_p_landing=3D1&_x_src=3Dmail&mmid=3D80cd028e354749=
+458b33af901d620a5cCHN1&amp;_x_sid=3Dfooting_unsubscribe&amp;locale_exemptio=
+n_scene=3Dunsubscribe" style=3D"font-size:10px;color:rgba(0,0,0,0.9);text-d=
+ecoration:underline;line-height:12px">Unsubscribe</a></span></div></td></tr=
+></tbody></table></td></tr></tbody></table></div><!--[if mso | IE]></td></t=
+r></table><![endif]--></td></tr></tbody></table></div><!--[if mso | IE]></t=
+d></tr></table><![endif]--> <!-- =E2=84=A2 --><!-- 117946 --></div></body><=
+/html>
+--bc4436bef5f005ef123d25a5e55b9ab521512ded9ea97476f46458bc8018--
